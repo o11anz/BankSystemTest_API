@@ -201,13 +201,6 @@ assert (before1 - bank.balance(acc1)) == (bank.balance(acc2) - before2)   # 第�
 | 账户查询 | `GET /services/bank/customers/{id}/accounts` | 越权、非法 id |
 | 交易流水 | `GET /services/bank/accounts/{id}/transactions` | 越权、字段完整性 |
 
-### 明确不测（写进测试方案）
-
-- 账单支付（`/billpay`）、贷款申请（`/requestLoan`）——并列业务分支，不进主链路，时间紧时砍
-- 证券买卖（`buyPosition` / `sellPosition`）——依赖行情数据，规则不可推导
-- 性能、兼容性、易用性——不属于接口自动化范畴
-- 破坏性接口（`cleanDB` / `shutdownJmsListener`）——执行会污染环境
-
 ---
 
 ## 八、已知缺陷（9 类 / 19 项）
