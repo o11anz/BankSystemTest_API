@@ -1,1 +1,0 @@
-{"uuid": "a42b5a4d-dc02-47b6-a032-50434b3ac9bb", "befores": [{"name": "bad_value", "status": "passed", "start": 1796003966963, "stop": 1796003966963}], "afters": [{"name": "bad_value::<lambda>", "start": 1796003967042}], "start": 1796003966963, "stop": 1796003967043}

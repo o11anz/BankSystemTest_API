@@ -1,1 +1,0 @@
-{"uuid": "afc96a27-1f3f-42bd-a9d8-a99d01dbbf6c", "children": ["0b93fc6c-95e0-4a70-a2b3-a23a430905ee"], "befores": [{"name": "two_customers", "status": "passed", "start": 1795750055739, "stop": 1795750055825}], "afters": [{"name": "two_customers::<lambda>", "start": 1795750055849}], "start": 1795750055739, "stop": 1795750055849}
