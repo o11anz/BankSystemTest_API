@@ -1,0 +1,20 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ---- 测试产物（每次运行都会变，不进仓库）----
+report/
+allure-report/
+*.log
+
+# ---- IDE ----
+.idea/
+.vscode/
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+
+# ---- 备份 ----
+*.bak
