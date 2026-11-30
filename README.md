@@ -123,6 +123,10 @@ BankSystemTest_API/
 39 passed, 26 xfailed
 ```
 
+跑完 `pytest` 后用 `allure serve report` 看可视化报告，总览如下（65 个执行项、0 failed）：
+
+![Allure 报告总览](docs/screenshots/allure-overview.png)
+
 | 状态 | 数量 | 含义 |
 |---|---|---|
 | `passed` | 39 | 系统行为符合预期 |
